@@ -91,14 +91,14 @@ L'activité du *datascientist* tend à se rapprocher de celle du développeur :
     - Introduction au terminal `Linux` ([Linux 101](https://ensae-reproductibilite.github.io/website/chapters/linux-101.html))
     - [**Contrôle de version**]{.blue2} avec `Git` ([Git _refresher_](https://ensae-reproductibilite.github.io/website/chapters/git.html))
 
-- [**Bonnes pratiques**]{.orange} de développement
+- :a: [**Bonnes pratiques**]{.orange} de développement
     - [**Travail collaboratif**]{.blue2} avec `Git`
     - [**Qualité**]{.blue2} du code
     - [**Structure**]{.blue2} des projets
     - Traitement des [**données volumineuses**]{.blue2}
     - Favoriser la [**portabilité**]{.blue2} d'une application
 
-- [**Mise en production**]{.orange}
+- :b: [**Mise en production**]{.orange}
     - Introduction au format `YAML`
     - [**Déploiement**]{.blue2}
     - [**MLOps**]{.blue2}

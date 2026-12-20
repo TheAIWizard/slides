@@ -1,4 +1,4 @@
-# Partie :one: : bonnes pratiques de développement
+# Partie :a: : bonnes pratiques de développement
 
 ## Plan de la partie
 
